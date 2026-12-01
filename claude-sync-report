@@ -37,7 +37,7 @@ echo "============== Sync overview [$PROFILE] =============="
 
 # --- Projects: size, file count, last modified ---
 # Projects live either directly under $PROJECTS (e.g. keep-todo2) or
-# bundled under $PROJECTS/projects/ (since 2026-09-03, see PROJECTS.md).
+# bundled under $PROJECTS/projects/ (since 2026-09-03, see docs/referenz-projekte.md in $PROJECTS).
 # Hidden folders (.claude etc.) and "projects" itself don't count as a project.
 echo "-- Projects ($PROJECTS) --"
 {
